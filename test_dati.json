@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "Claudio",
+        "ruolo": "Manager",
+        "anni_esperienza": 10
+    },
+    {
+        "nome": "Luca",
+        "ruolo": "Sviluppatore",
+        "anni_esperienza": 5
+    },
+    {
+        "nome": "Sara",
+        "ruolo": "Designer",
+        "anni_esperienza": 7
+    },
+    {
+        "nome": "Giulia",
+        "ruolo": "Analista",
+        "anni_esperienza": 3
+    }
+]
